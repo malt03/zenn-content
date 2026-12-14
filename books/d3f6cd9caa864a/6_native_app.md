@@ -1,3 +1,0 @@
----
-title: "iOSとAndroidで動かそう"
----
