@@ -1,0 +1,15 @@
+title: "ビットコイン懐疑論 - 2100万枚の約束は、守れない"
+summary: "ビットコインは通貨にはなれない。だが「デジタルゴールド」としてなら本物になれるかもしれない。そのためには量子計算機とセキュリティ予算という二つの課題を越え、「2100万枚の発行上限」を手放す必要がある。懐疑派の筆者がその行く末を検証します。"
+topics: ["bitcoin", "blockchain", "cryptocurrency", "economics"]
+published: false
+price: 0 # 有料の場合200〜5000
+# 本に含めるチャプターを順番に並べましょう
+chapters:
+  - conclusion-first
+  - not-a-currency
+  - digital-gold
+  - quantum
+  - security-budget
+  - counterarguments
+  - perpetual-issuance
+  - conclusion
